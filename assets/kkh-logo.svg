@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Krishna Kumar Hardwares</title>
+  <desc id="desc">Distinctive K monogram combining a house silhouette, plumbing pipe and water droplet.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7b77f"/><stop offset="1" stop-color="#9b713b"/></linearGradient>
+  </defs>
+  <path d="M16 54 64 15l48 39v56H16Z" fill="#243c48"/>
+  <path d="M25 56 64 24l39 32v45H25Z" fill="none" stroke="#f5f3ed" stroke-width="2.5" opacity=".75"/>
+  <path d="M43 91V43h10v23l25-23h14L63 67l30 29H78L53 72v19Z" fill="#f5f3ed"/>
+  <path d="M81 30c-7 10-11 15-11 22a11 11 0 0 0 22 0c0-7-4-12-11-22Z" fill="url(#gold)" stroke="#243c48" stroke-width="2"/>
+  <path d="M16 113h96" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="113" r="4" fill="#f5f3ed"/>
+</svg>

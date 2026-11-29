@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("kkh-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" id="themeColor" content="#243c48">
+  <title>Krishna Kumar Hardwares Barabanki | Plumbing &amp; Sanitaryware</title>
+  <meta name="description" content="Hardware, plumbing and sanitaryware shop in Barabanki, Uttar Pradesh. Proprietor Rahul Awasthi. Taps, pipes, tanks, pumps and tools for retail and wholesale. WhatsApp +91 95069 37439.">
+  <meta name="keywords" content="Krishna Kumar Hardwares, hardware shop Barabanki, plumbing store Barabanki, sanitaryware Barabanki, Rahul Awasthi, taps, pipes, water tanks, water pumps">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Rahul Awasthi">
+  <meta name="designer" content="Abhishek">
+  <meta name="geo.region" content="IN-UP">
+  <meta name="geo.placename" content="Barabanki">
+  <meta name="geo.position" content="26.92;81.20">
+  <meta name="ICBM" content="26.92, 81.20">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Krishna Kumar Hardwares">
+  <meta property="og:title" content="Krishna Kumar Hardwares | Hardware Shop in Barabanki">
+  <meta property="og:description" content="Plumbing, sanitaryware and hardware in Barabanki. Ask proprietor Rahul Awasthi for the latest price on WhatsApp.">
+  <meta property="og:image" content="assets/photos/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Krishna Kumar Hardwares | Hardware Shop in Barabanki">
+  <meta name="twitter:description" content="Plumbing, sanitaryware and hardware in Barabanki. Ask proprietor Rahul Awasthi for the latest price on WhatsApp.">
+  <meta name="twitter:image" content="assets/photos/hero.jpg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/kkh-logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HardwareStore",
+    "name": "Krishna Kumar Hardwares",
+    "description": "Hardware, plumbing and sanitaryware shop in Barabanki for retail customers and wholesale enquiries.",
+    "image": "assets/photos/hero.jpg",
+    "telephone": "+919506937439",
+    "currenciesAccepted": "INR",
+    "founder": { "@type": "Person", "name": "Rahul Awasthi" },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barabanki",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 26.92,
+      "longitude": 81.20
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Krishna%20Kumar%20Hardwares%20Barabanki",
+    "areaServed": { "@type": "City", "name": "Barabanki" },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+919506937439",
+      "contactType": "customer service",
+      "areaServed": "IN",
+      "availableLanguage": ["en", "hi"]
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Hardware, plumbing and sanitaryware",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Taps and Faucets" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pipes and Fittings" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Sanitaryware" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Water Tanks" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Water Pumps" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Tools and Fasteners" } }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Krishna Kumar Hardwares home">
+        <img src="assets/kkh-logo.svg" alt="Krishna Kumar Hardwares logo">
+        <span class="brand-copy"><strong>KRISHNA KUMAR</strong><small>HARDWARES</small></span>
+      </a>
+
+      <div class="nav-cluster">
+        <nav class="main-nav" id="mainNav">
+          <a class="active" href="#top">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#products">Products</a>
+          <a href="#brands">Brands</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="#" data-whatsapp-general>WhatsApp Us <span>↗</span></a>
+        </nav>
+        <div class="nav-tools">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"></path>
+            </svg>
+            <span class="theme-word"></span>
+          </button>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span></span> HARDWARE · PLUMBING · SANITARYWARE</p>
+          <p class="hero-hindi">बाराबंकी का भरोसेमंद हार्डवेयर स्टोर</p>
+          <h1>Everything your space needs. <em>Quality that lasts.</em></h1>
+          <p class="hero-description">Krishna Kumar Hardwares in Barabanki keeps plumbing, bathroom fittings, tanks, tools and everyday hardware under one roof. Ask Rahul Awasthi for the latest price.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#categories">Explore Categories <span>→</span></a>
+            <a class="button button-outline-light" href="#" data-whatsapp-general>Enquire on WhatsApp</a>
+          </div>
+          <div class="hero-note">
+            <span class="note-check">✓</span>
+            <span>Owner · Rahul Awasthi</span>
+            <i></i>
+            <span>Barabanki, Uttar Pradesh</span>
+          </div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span class="stamp-ring"></span>
+          <span class="stamp-top">RAHUL AWASTHI</span>
+          <strong>KKH</strong>
+          <span class="stamp-bottom">BARABANKI</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#categories"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="reveal">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></svg>
+          </span>
+          <span><strong>Wide Product Range</strong><small>Fittings, pipes, tanks, tools and finishing</small></span>
+        </div>
+        <div class="reveal">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 8h16v11H4zM8 8V6a4 4 0 0 1 8 0v2"></path></svg>
+          </span>
+          <span><strong>Retail & Wholesale</strong><small>Homes, contractors and bulk lists</small></span>
+        </div>
+        <div class="reveal">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 6h14v9H8l-3 3z"></path></svg>
+          </span>
+          <span><strong>Price on WhatsApp</strong><small>Send the product, get today's rate</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">EXPLORE OUR RANGE</p>
+            <h2>Shop by <em>category</em></h2>
+          </div>
+          <p>From the pipe in the wall to the tap on the basin, browse the kind of stock a Barabanki hardware counter is asked for every day.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card reveal" href="#products" data-category-link="Taps & Faucets">
+            <img src="assets/photos/tap.jpg" alt="Chrome bathroom tap" loading="lazy">
+            <span class="category-index">01</span>
+            <span class="category-caption"><strong>Taps & Faucets</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Pipes & Fittings">
+            <img src="assets/photos/pipes.jpg" alt="Metal pipes and fittings" loading="lazy">
+            <span class="category-index">02</span>
+            <span class="category-caption"><strong>Pipes & Fittings</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Water Tanks">
+            <img src="assets/photos/tank.jpg" alt="Water storage on a rooftop" loading="lazy">
+            <span class="category-index">03</span>
+            <span class="category-caption"><strong>Water Tanks</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Sanitaryware">
+            <img src="assets/photos/sanitary.jpg" alt="Modern bathroom sanitaryware" loading="lazy">
+            <span class="category-index">04</span>
+            <span class="category-caption"><strong>Sanitaryware</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Showers & Accessories">
+            <img src="assets/photos/shower.jpg" alt="Rain shower in a bathroom" loading="lazy">
+            <span class="category-index">05</span>
+            <span class="category-caption"><strong>Showers & Accessories</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Wash Basins">
+            <img src="assets/photos/basin.jpg" alt="Ceramic wash basin" loading="lazy">
+            <span class="category-index">06</span>
+            <span class="category-caption"><strong>Wash Basins</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Bathroom Accessories">
+            <img src="assets/photos/accessories.jpg" alt="Bathroom fittings and accessories" loading="lazy">
+            <span class="category-index">07</span>
+            <span class="category-caption"><strong>Bathroom Accessories</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Valves & Cocks">
+            <img src="assets/photos/pipes.jpg" alt="Plumbing valves and fittings" loading="lazy">
+            <span class="category-index">08</span>
+            <span class="category-caption"><strong>Valves & Cocks</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Adhesives & Chemicals">
+            <img src="assets/photos/sealant.jpg" alt="Workshop materials and sealants" loading="lazy">
+            <span class="category-index">09</span>
+            <span class="category-caption"><strong>Adhesives & Chemicals</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Door & Cabinet Hardware">
+            <img src="assets/photos/door.jpg" alt="Door handle and cabinet hardware" loading="lazy">
+            <span class="category-index">10</span>
+            <span class="category-caption"><strong>Door & Cabinet Hardware</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Water Pumps">
+            <img src="assets/photos/pump.jpg" alt="Motor and pump equipment" loading="lazy">
+            <span class="category-index">11</span>
+            <span class="category-caption"><strong>Water Pumps</strong><small>Explore collection ↗</small></span>
+          </a>
+          <a class="category-card reveal" href="#products" data-category-link="Tools & Fasteners">
+            <img src="assets/photos/tools.jpg" alt="Hand tools on a workbench" loading="lazy">
+            <span class="category-index">12</span>
+            <span class="category-caption"><strong>Tools & Fasteners</strong><small>Explore collection ↗</small></span>
+          </a>
+        </div>
+        <p class="category-footnote">Need a size or brand that is not on this page? <a href="#" data-whatsapp-general>Ask Rahul Awasthi on WhatsApp →</a></p>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-photo"></div>
+      <div class="feature-copy">
+        <p class="eyebrow light">BARABANKI SHOWROOM</p>
+        <h2>Build better.<br><em>Ask locally.</em></h2>
+        <p>A photo from the site, a brand name, or a rough quantity is enough to start. The shop confirms what is available before you travel.</p>
+        <a class="text-link light-link" href="#products">Discover our products <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading product-heading reveal">
+          <div>
+            <p class="eyebrow">A FEW CUSTOMER FAVOURITES</p>
+            <h2>Popular <em>products</em></h2>
+          </div>
+          <p>Prices move, so they are not printed here. Tap a product and WhatsApp opens with the name already written.</p>
+        </div>
+        <div class="product-toolbar">
+          <div class="filter-list" id="filterList">
+            <button class="filter-btn active" type="button" data-filter="All">All</button>
+            <button class="filter-btn" type="button" data-filter="Taps & Faucets">Taps</button>
+            <button class="filter-btn" type="button" data-filter="Pipes & Fittings">Pipes</button>
+            <button class="filter-btn" type="button" data-filter="Sanitaryware">Sanitaryware</button>
+            <button class="filter-btn" type="button" data-filter="Showers & Accessories">Showers</button>
+            <button class="filter-btn" type="button" data-filter="Wash Basins">Basins</button>
+            <button class="filter-btn" type="button" data-filter="Water Tanks">Tanks</button>
+            <button class="filter-btn" type="button" data-filter="Bathroom Accessories">Accessories</button>
+            <button class="filter-btn" type="button" data-filter="Valves & Cocks">Valves</button>
+            <button class="filter-btn" type="button" data-filter="Adhesives & Chemicals">Adhesives</button>
+            <button class="filter-btn" type="button" data-filter="Door & Cabinet Hardware">Door Hardware</button>
+            <button class="filter-btn" type="button" data-filter="Water Pumps">Pumps</button>
+            <button class="filter-btn" type="button" data-filter="Tools & Fasteners">Tools</button>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" id="productSearch" placeholder="Search products..." aria-label="Search products" autocomplete="off">
+          </label>
+        </div>
+      </div>
+
+      <div class="product-marquee" aria-hidden="true">
+        <div class="product-marquee-track">
+          <span>CPVC Pipes</span><i>✦</i><span>Angle Valves</span><i>✦</i><span>Health Faucets</span><i>✦</i><span>Flush Tanks</span><i>✦</i><span>Shower Panels</span><i>✦</i><span>Brass Fittings</span><i>✦</i><span>Water Pumps</span><i>✦</i><span>Door Handles</span><i>✦</i>
+          <span>CPVC Pipes</span><i>✦</i><span>Angle Valves</span><i>✦</i><span>Health Faucets</span><i>✦</i><span>Flush Tanks</span><i>✦</i><span>Shower Panels</span><i>✦</i><span>Brass Fittings</span><i>✦</i><span>Water Pumps</span><i>✦</i><span>Door Handles</span><i>✦</i>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="product-grid" id="productGrid">
+          <article class="product-card reveal" data-category="Taps & Faucets" data-name="Chrome basin mixer faucet">
+            <div class="product-image"><img src="assets/photos/tap.jpg" alt="Chrome basin mixer faucet" loading="lazy"><span class="product-tag">BATH FITTINGS</span></div>
+            <div class="product-info"><small>TAPS & FAUCETS</small><h3>Chrome Basin Mixer</h3><p>Wall and deck mounted designs</p><button class="enquire-link" type="button" data-product="Chrome Basin Mixer">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Showers & Accessories" data-name="Overhead rain shower">
+            <div class="product-image"><img src="assets/photos/shower.jpg" alt="Overhead rain shower" loading="lazy"><span class="product-tag">BATH FITTINGS</span></div>
+            <div class="product-info"><small>SHOWERS</small><h3>Overhead Rain Shower</h3><p>Arms, heads and diverters</p><button class="enquire-link" type="button" data-product="Overhead Rain Shower">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Wash Basins" data-name="Ceramic wash basin">
+            <div class="product-image"><img src="assets/photos/basin.jpg" alt="Ceramic wash basin" loading="lazy"><span class="product-tag">SANITARYWARE</span></div>
+            <div class="product-info"><small>WASH BASINS</small><h3>Ceramic Wash Basin</h3><p>Countertop and wall-hung styles</p><button class="enquire-link" type="button" data-product="Ceramic Wash Basin">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Sanitaryware" data-name="Western toilet commode">
+            <div class="product-image"><img src="assets/photos/sanitary.jpg" alt="Modern bathroom sanitaryware" loading="lazy"><span class="product-tag">SANITARYWARE</span></div>
+            <div class="product-info"><small>SANITARYWARE</small><h3>Western Toilet Seat</h3><p>Coupled, wall-hung and one-piece</p><button class="enquire-link" type="button" data-product="Western Toilet Seat">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Pipes & Fittings" data-name="PVC CPVC pipe fittings">
+            <div class="product-image"><img src="assets/photos/pipes.jpg" alt="Pipes and plumbing fittings" loading="lazy"><span class="product-tag">PLUMBING</span></div>
+            <div class="product-info"><small>PIPES & FITTINGS</small><h3>PVC / CPVC Pipe Fittings</h3><p>Elbows, tees, couplers and sizes</p><button class="enquire-link" type="button" data-product="PVC / CPVC Pipe Fittings">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Water Tanks" data-name="Water storage tank">
+            <div class="product-image"><img src="assets/photos/tank.jpg" alt="Water storage" loading="lazy"><span class="product-tag">WATER STORAGE</span></div>
+            <div class="product-info"><small>WATER TANKS</small><h3>Water Storage Tank</h3><p>Ask for the litre size you need</p><button class="enquire-link" type="button" data-product="Water Storage Tank">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Valves & Cocks" data-name="Brass angle valve">
+            <div class="product-image"><img src="assets/photos/pipes.jpg" alt="Plumbing valves" loading="lazy"><span class="product-tag">PLUMBING</span></div>
+            <div class="product-info"><small>VALVES & COCKS</small><h3>Brass Angle Valve</h3><p>Basin, cistern and geyser points</p><button class="enquire-link" type="button" data-product="Brass Angle Valve">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Bathroom Accessories" data-name="Health faucet and accessories">
+            <div class="product-image"><img src="assets/photos/accessories.jpg" alt="Bathroom accessories" loading="lazy"><span class="product-tag">ACCESSORIES</span></div>
+            <div class="product-info"><small>ACCESSORIES</small><h3>Health Faucet Set</h3><p>Hooks, rods and health faucets</p><button class="enquire-link" type="button" data-product="Health Faucet Set">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Door & Cabinet Hardware" data-name="Door handle lock set">
+            <div class="product-image"><img src="assets/photos/door.jpg" alt="Door handle" loading="lazy"><span class="product-tag">HARDWARE</span></div>
+            <div class="product-info"><small>DOOR HARDWARE</small><h3>Door Handle Set</h3><p>Mortise, locks and cabinet pulls</p><button class="enquire-link" type="button" data-product="Door Handle Set">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Adhesives & Chemicals" data-name="PVC solvent cement">
+            <div class="product-image"><img src="assets/photos/sealant.jpg" alt="Sealants and adhesives" loading="lazy"><span class="product-tag">CHEMICALS</span></div>
+            <div class="product-info"><small>ADHESIVES</small><h3>Solvent Cement</h3><p>PVC, CPVC and silicone sealant</p><button class="enquire-link" type="button" data-product="Solvent Cement">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Water Pumps" data-name="Domestic water pump">
+            <div class="product-image"><img src="assets/photos/pump.jpg" alt="Water pump equipment" loading="lazy"><span class="product-tag">PUMPS</span></div>
+            <div class="product-info"><small>WATER PUMPS</small><h3>Domestic Water Pump</h3><p>Share the head and floor count</p><button class="enquire-link" type="button" data-product="Domestic Water Pump">Get Latest Price <span>↗</span></button></div>
+          </article>
+          <article class="product-card reveal" data-category="Tools & Fasteners" data-name="Hand tools and fasteners">
+            <div class="product-image"><img src="assets/photos/tools.jpg" alt="Hand tools and fasteners" loading="lazy"><span class="product-tag">TOOLS</span></div>
+            <div class="product-info"><small>TOOLS</small><h3>Tools & Fasteners</h3><p>Screws, anchors, drills and bits</p><button class="enquire-link" type="button" data-product="Tools and Fasteners">Get Latest Price <span>↗</span></button></div>
+          </article>
+        </div>
+        <div class="no-results" id="noResults" hidden>No products found. Try another search or <a href="#" data-whatsapp-general>ask the shop directly</a>.</div>
+        <div class="center-action"><a class="button button-dark" href="#" data-whatsapp-general>Enquire About Any Product <span>→</span></a></div>
+        <p class="demo-note">Photos are illustrative. Brand, size and stock should be confirmed with the shop before you buy.</p>
+      </div>
+    </section>
+
+    <section class="brands-section" id="brands">
+      <div class="container">
+        <p class="eyebrow light">BRANDS CUSTOMERS ASK FOR</p>
+        <h2>Trusted names.<br><em>Confirm on the counter.</em></h2>
+        <p class="brands-intro">These are names people enquire about. A name on this page is not a promise that it is in stock today.</p>
+      </div>
+      <div class="brand-marquee" aria-hidden="true">
+        <div class="brand-marquee-track">
+          <span>CERA</span><span>Jaquar</span><span>Hindware</span><span>Astral</span><span>Supreme</span><span>Parryware</span><span>Prince</span><span>Finolex</span><span>Ajay</span><span>Kirloskar</span><span>Somany</span>
+          <span>CERA</span><span>Jaquar</span><span>Hindware</span><span>Astral</span><span>Supreme</span><span>Parryware</span><span>Prince</span><span>Finolex</span><span>Ajay</span><span>Kirloskar</span><span>Somany</span>
+        </div>
+      </div>
+      <div class="container">
+        <p class="brands-disclaimer">Brand names are examples, not a confirmed dealership list. Message the shop to check the brand you need.</p>
+      </div>
+    </section>
+
+    <section class="section proprietor-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">THE SHOP IN BARABANKI</p>
+            <h2>Meet the owner. <em>Visit the store.</em></h2>
+          </div>
+          <p>Krishna Kumar Hardwares is run by Rahul Awasthi in Barabanki. Walk in with a sample, or send a photo before you leave home.</p>
+        </div>
+
+        <div class="proprietor-grid">
+          <article class="proprietor-card reveal">
+            <div class="seal" aria-hidden="true"><span>RA</span></div>
+            <p class="eyebrow">PROPRIETOR</p>
+            <h3>Rahul Awasthi</h3>
+            <p>Ask for Rahul Awasthi at the counter for fittings, pipes, tanks, tools and sanitaryware. Retail customers and contractors can both enquire.</p>
+            <ul class="proprietor-facts">
+              <li><span>Shop</span><strong>Krishna Kumar Hardwares</strong></li>
+              <li><span>Owner</span><strong>Rahul Awasthi</strong></li>
+              <li><span>Location</span><strong>Barabanki, Uttar Pradesh</strong></li>
+              <li><span>Phone</span><strong><a href="tel:+919506937439">+91 95069 37439</a></strong></li>
+            </ul>
+          </article>
+          <article class="visit-card reveal">
+            <p class="eyebrow light">FIND THE SHOP</p>
+            <h3>Barabanki</h3>
+            <p>Uttar Pradesh, India</p>
+            <a class="button button-gold" href="https://www.google.com/maps/search/?api=1&query=Krishna%20Kumar%20Hardwares%20Barabanki" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a>
+            <p class="visit-note">Call or WhatsApp if you need a particular brand or a bulk quantity, so the shop can confirm it before you travel.</p>
+          </article>
+        </div>
+
+        <p class="subhead">Who the counter is for</p>
+        <div class="audience-grid">
+          <article class="audience-card reveal">
+            <span class="audience-kicker">FOR HOMEOWNERS</span>
+            <h3>Retail customers</h3>
+            <p>Repairs, a new bathroom, or one missing fitting. Share the photo and the size you measured.</p>
+            <a href="#" data-whatsapp-type="Retail" class="text-link">Enquire for retail <span>→</span></a>
+          </article>
+          <article class="audience-card wholesale-card reveal">
+            <span class="audience-kicker">FOR PROFESSIONALS</span>
+            <h3>Wholesale & bulk</h3>
+            <p>Contractors and shops can send a list. Ask about quantity, specification and what can be arranged.</p>
+            <a href="#" data-whatsapp-type="Wholesale" class="text-link">Enquire for wholesale <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">HOW AN ENQUIRY WORKS</p>
+            <h2>Three steps. <em>No stale price.</em></h2>
+          </div>
+          <p>Other hardware catalogues hide the rate or print one that is already old. Here the rate comes back from the shop.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <b>01</b>
+            <h3>Choose the item</h3>
+            <p>Use a category, the search box, or just the brand name you already have in mind.</p>
+          </li>
+          <li class="step reveal">
+            <b>02</b>
+            <h3>Open WhatsApp</h3>
+            <p>Get Latest Price writes the product into a message to Krishna Kumar Hardwares.</p>
+          </li>
+          <li class="step reveal">
+            <b>03</b>
+            <h3>Confirm in Barabanki</h3>
+            <p>Rahul Awasthi checks brand, size and today's price before you commit.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact-cta" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S HELP WITH YOUR NEXT PROJECT</p>
+          <h2>Looking for something <em>specific?</em></h2>
+          <p>Send the product name, a photo, or the quantity. The shop is in Barabanki, and the owner is Rahul Awasthi.</p>
+          <p class="contact-phone"><a href="tel:+919506937439">+91 95069 37439</a></p>
+        </div>
+        <a class="button button-on-gold" href="#" data-whatsapp-general>Start a WhatsApp Enquiry <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top">
+          <img src="assets/kkh-logo.svg" alt="">
+          <span class="brand-copy"><strong>KRISHNA KUMAR</strong><small>HARDWARES</small></span>
+        </a>
+        <p>Hardware, plumbing and sanitaryware in Barabanki. Proprietor Rahul Awasthi.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#brands">Brands</a>
+        <a href="#about">About</a>
+      </div>
+      <address>
+        <h4>Visit</h4>
+        <p>Rahul Awasthi</p>
+        <p>Krishna Kumar Hardwares</p>
+        <p>Barabanki, Uttar Pradesh, India</p>
+        <a href="tel:+919506937439">+91 95069 37439</a>
+        <a href="#" data-whatsapp-general>WhatsApp Enquiry</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Krishna%20Kumar%20Hardwares%20Barabanki" target="_blank" rel="noopener">Find us on Maps ↗</a>
+      </address>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Krishna Kumar Hardwares. All rights reserved.</span>
+      <span>Barabanki · Rahul Awasthi</span>
+    </div>
+    <p class="container site-credit"><a href="https://portfolio-abhishek-theta.vercel.app/" target="_blank" rel="noopener noreferrer">Developed and designed by Abhishek</a></p>
+  </footer>
+
+  <a class="wa-fab" href="#" data-whatsapp-general aria-label="Chat with Krishna Kumar Hardwares on WhatsApp">
+    <span class="wa-icon">
+      <span class="wa-fab-ring"></span>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.5.9.9-3.4-.2-.3A9 9 0 1 1 12 21zm4.7-6.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.7.9c-.1.2-.3.2-.5.1-1.5-.7-2.5-1.6-3.3-3.1-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.2.7.3 1.2.4 1.6.5.7.2 1.3.2 1.8.1.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.1-1.3-.1-.2-.3-.2-.5-.3z"/>
+      </svg>
+    </span>
+    <span class="wa-fab-text">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
